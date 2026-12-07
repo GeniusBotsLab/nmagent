@@ -11,7 +11,7 @@
 | Файл | О чём |
 |---|---|
 | [docs/01-migration-plan.md](docs/01-migration-plan.md) | План переноса стека Grok-ботов в Hermes и дополнение: что добавляют Апорт и Программист |
-| [docs/02-aport-research.md](docs/02-aport-research.md) | Исследование Апорта (пока заглушка: ожидается сводка) |
+| [docs/02-aport-research.md](docs/02-aport-research.md) | Исследование Апорта: сравнение Hermes и Grok-ботов, пробелы, CS329Z, ограничения |
 | [docs/03-programmer-architecture.md](docs/03-programmer-architecture.md) | Архитектура Программиста: профили, шина, лимиты, этапы и решения для Князя |
 | [docs/04-stanford-cs329z.md](docs/04-stanford-cs329z.md) | Курс Stanford CS329Z: как нейромесу разбирать лекции по транскриптам |
 | [docs/05-understanding.md](docs/05-understanding.md) | Понимание: проактивная помощь Князю, долгая память, девиз «Чтоб заебись было» |
