@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="NM neon technology logo">
+  <defs>
+    <linearGradient id="neonGradient" x1="210" y1="350" x2="800" y2="650" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="48%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+
+    <linearGradient id="networkGradient" x1="100" y1="240" x2="900" y2="760" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feColorMatrix in="blur" type="matrix"
+        values="0 0 0 0 0.10
+                0 0 0 0 0.75
+                0 0 0 0 1.00
+                0 0 0 0.85 0" result="cyanGlow"/>
+      <feMerge>
+        <feMergeNode in="cyanGlow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="nodeGlow" x="-150%" y="-150%" width="400%" height="400%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1024" height="1024" fill="#080812"/>
+
+  <g fill="none" stroke="url(#networkGradient)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.38">
+    <path d="M112 368 L182 328 L248 364 L190 428 L126 476"/>
+    <path d="M98 604 L176 558 L244 590 L286 548"/>
+    <path d="M146 696 L204 662 L270 700"/>
+    <path d="M778 350 L842 304 L914 344 L870 414 L932 456"/>
+    <path d="M786 574 L850 534 L924 574"/>
+    <path d="M768 684 L832 646 L906 692"/>
+    <path d="M290 246 L346 214 L402 246"/>
+    <path d="M636 238 L692 210 L742 244"/>
+  </g>
+
+  <g fill="url(#networkGradient)" opacity="0.75" filter="url(#nodeGlow)">
+    <circle cx="112" cy="368" r="5"/>
+    <circle cx="182" cy="328" r="4"/>
+    <circle cx="248" cy="364" r="5"/>
+    <circle cx="126" cy="476" r="4"/>
+    <circle cx="98" cy="604" r="4"/>
+    <circle cx="176" cy="558" r="5"/>
+    <circle cx="286" cy="548" r="4"/>
+    <circle cx="146" cy="696" r="4"/>
+    <circle cx="270" cy="700" r="4"/>
+    <circle cx="778" cy="350" r="4"/>
+    <circle cx="842" cy="304" r="5"/>
+    <circle cx="914" cy="344" r="4"/>
+    <circle cx="932" cy="456" r="5"/>
+    <circle cx="786" cy="574" r="4"/>
+    <circle cx="850" cy="534" r="5"/>
+    <circle cx="924" cy="574" r="4"/>
+    <circle cx="768" cy="684" r="4"/>
+    <circle cx="906" cy="692" r="5"/>
+    <circle cx="346" cy="214" r="4"/>
+    <circle cx="692" cy="210" r="4"/>
+  </g>
+
+  <g fill="none" stroke="url(#neonGradient)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M238 642 V356 L430 642 V356 M526 642 V356 L652 526 L780 356 V642"
+      stroke-width="58" opacity="0.18" filter="url(#glow)"/>
+    <path d="M238 642 V356 L430 642 V356 M526 642 V356 L652 526 L780 356 V642"
+      stroke-width="34" filter="url(#glow)"/>
+    <path d="M238 642 V356 L430 642 V356 M526 642 V356 L652 526 L780 356 V642"
+      stroke-width="24"/>
+  </g>
+
+  <g filter="url(#nodeGlow)">
+    <g fill="#22d3ee">
+      <circle cx="238" cy="356" r="15"/>
+      <circle cx="238" cy="642" r="13"/>
+      <circle cx="430" cy="642" r="15"/>
+      <circle cx="430" cy="356" r="13"/>
+      <circle cx="526" cy="642" r="14"/>
+      <circle cx="526" cy="356" r="15"/>
+      <circle cx="652" cy="526" r="15"/>
+    </g>
+    <g fill="#8b5cf6">
+      <circle cx="780" cy="356" r="15"/>
+      <circle cx="780" cy="642" r="13"/>
+    </g>
+    <g fill="#e0faff">
+      <circle cx="238" cy="356" r="4"/>
+      <circle cx="430" cy="642" r="4"/>
+      <circle cx="526" cy="356" r="4"/>
+      <circle cx="652" cy="526" r="4"/>
+      <circle cx="780" cy="356" r="4"/>
+    </g>
+  </g>
+
+  <g fill="none" stroke="url(#networkGradient)" stroke-width="3" stroke-linecap="round" opacity="0.6">
+    <path d="M238 356 L202 302 L152 302"/>
+    <path d="M430 356 L468 302 L514 302"/>
+    <path d="M526 642 L488 700 L432 700"/>
+    <path d="M652 526 L706 526 L742 486"/>
+    <path d="M780 642 L830 692 L882 692"/>
+  </g>
+
+  <g fill="#5eeaf8" filter="url(#nodeGlow)">
+    <circle cx="152" cy="302" r="5"/>
+    <circle cx="514" cy="302" r="5"/>
+    <circle cx="432" cy="700" r="5"/>
+    <circle cx="742" cy="486" r="5"/>
+    <circle cx="882" cy="692" r="5"/>
+  </g>
+
+  <text x="512" y="786"
+        text-anchor="middle"
+        fill="#9aeef7"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="27"
+        font-weight="600"
+        letter-spacing="13">НОУНЕЙМ</text>
+
+  <path d="M352 818 H672" stroke="#22d3ee" stroke-width="2" stroke-linecap="round" opacity="0.34"/>
+</svg>
