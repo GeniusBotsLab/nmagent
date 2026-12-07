@@ -168,7 +168,7 @@ delegation:
 ### 4.3. Канбан, память, Telegram, безопасность, сжатие, cron
 
 ```yaml
-timezone: America/Los_Angeles
+timezone: Europe/Chisinau
 kanban:
   dispatch_in_gateway: true     # только хост / профиль allin; у programmer, aport, lin — false
   notify_in_gateway: true
@@ -321,7 +321,7 @@ hermes memory status
 |---|---|
 | `schedule` | `'30m'`, `'every 2h'`, `'0 9 * * *'` |
 | `--name` | Человекочитаемое имя |
-| `--timezone America/Los_Angeles` | Стена часов Князя, не TZ машины вслепую |
+| `--timezone Europe/Chisinau` | Стена часов Князя, не TZ машины вслепую |
 | `--deliver` | `origin`, `local`, `telegram`, `platform:chat_id` (id в git не писать), `bot-chat[:profile]`, `room:…` |
 | `--failure-deliver` | Для шумных jobs — `local` (тихий отказ, видно в `cron list`) |
 | `--catch-up off` | Не догонять пропущенное после простоя (иначе ночной «навёрстанный» дайджест) |
@@ -343,7 +343,7 @@ hermes memory status
 
 ### 8.2. Набор заданий (черновик)
 
-Все расписания — `America/Los_Angeles`. Доставлять в рабочий чат Князя / AllIN, без секретов и без действий наружу.
+Все расписания — `Europe/Chisinau`. Доставлять в рабочий чат Князя / AllIN, без секретов и без действий наружу.
 
 1. **watchdog-health** (P0 инфраструктуры). Каждые 5–10 минут, `--no-agent`. Скрипт: `free`, диск, жив ли шлюз (`hermes gateway status` / `hermes cron status`), не растёт ли RSS без меры. Норма — пустой stdout. Сбой P0 (шлюз мёртв, OOM, диск кончился) — короткое предупреждение, в тихие часы тоже (единственное исключение из тишины). Иначе — только днём.
 2. **morning-digest**. `0 9 * * *` (09:00 каждый день). На текущей ВМ — `--no-agent`: сводка открытых карточек, `blocked`/`review` с ID одобрений, зависшие, инциденты cron, свободная память. После апгрейда можно добавить агентную обёртку на Luna (`--reasoning-effort low`, `--continuity`, `--catch-up off`) — отдельным «да». Если новых пунктов нет — одна строка «тихо» или пустой stdout.
@@ -354,7 +354,7 @@ hermes memory status
 
 ### 8.3. Правила тишины
 
-- **Тихие часы: 23:00–08:00 America/Los_Angeles.** В Telegram не писать, кроме P0 (шлюз упал, диск/OOM, потеря опроса Telegram). Дайджесты и пинги зависших в это окно не догонять (`--catch-up off`).
+- **Тихие часы: 23:00–08:00 Europe/Chisinau.** В Telegram не писать, кроме P0 (шлюз упал, диск/OOM, потеря опроса Telegram). Дайджесты и пинги зависших в это окно не догонять (`--catch-up off`).
 - Выходные: утренний дайджест можно оставить; пинги зависших — только в будни, пока Князь не попросит иначе.
 - Не спамить: один утренний дайджест; kanban-check молчит при неизменной доске; зависшая карточка — не чаще одного пинга в сутки.
 - Cron ничего не публикует, не мержит, не платит, не пишет в prod, не отвечает клиентам.
@@ -367,7 +367,7 @@ hermes memory status
 # только после «да» и появления скриптов без секретов
 hermes -p allin cron create "0 9 * * *" \
   --name morning-digest \
-  --timezone America/Los_Angeles \
+  --timezone Europe/Chisinau \
   --no-agent --script /home/hermes/.hermes/scripts/morning_digest.sh \
   --deliver telegram \
   --catch-up off --grace-minutes 0 \
@@ -376,7 +376,7 @@ hermes -p allin cron create "0 9 * * *" \
 
 hermes -p allin cron create "*/10 * * * *" \
   --name watchdog-health \
-  --timezone America/Los_Angeles \
+  --timezone Europe/Chisinau \
   --no-agent --script /home/hermes/.hermes/scripts/watchdog_health.sh \
   --deliver telegram --failure-deliver local \
   --catch-up off --no-wrap-response \
