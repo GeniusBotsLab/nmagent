@@ -1,6 +1,8 @@
-# План «Франкенштейн» v1.1 — агент «ноунейм» (NM)
+# nmagent v1 Frankenstein — собираем на базе Hermes Agent, диджей-подход
 
-Агент называется **ноунейм** (NM, как нейромес). Эскизы знака: [logos/noname/](../logos/noname/). Ранние варианты монограммы NM — в [logos/nm/](../logos/nm/).
+Продукт nmagent (neuromedia agent), версия 1 — Frankenstein. Собирается на базе Hermes Agent, но будет сильно доработан — от Гермеса ничего не останется. Диджей-подход: берём лучшие куски отовсюду (ElizaOS, Letta, OpenClaw, grok-bots, CS329Z).
+
+База на старте: Hermes Agent (автор — Nous Research, MIT).
 
 Документ собран 7 декабря 2026 для Князя. Расписания и тихие часы — **Europe/Chisinau**. Это **только план**. Версия 1.1 учитывает полный план Программиста ([docs/04b-programmer-frankenstein.md](04b-programmer-frankenstein.md)).
 
@@ -22,7 +24,7 @@
 
 Собрать из Hermes Agent v0.23.6 на hermes-lab-nous систему уровня Grok-ботов / Claude на моделях `gpt-5.6-terra` (код и основная работа) и `gpt-6-luna` (ревью и вспомогательные задачи), взяв лучшее из трёх аналогов.
 
-Имя сборки и агента: **ноунейм** (NM) / **Франкенштейн**. Знак: [logos/noname/](../logos/noname/).
+Имя продукта: **nmagent** (neuromedia agent), версия 1 — **Frankenstein**. Логотипы будут позже.
 
 ### Что берём у какого аналога
 
@@ -36,7 +38,7 @@ Hosted rooms Гермеса на теге v0.23.6 **«not yet certified»** дл
 
 ### Источники
 
-- Репозиторий `GeniusBotsLab/neuromes`, ветка `plan/initial`: [docs/01-migration-plan.md](01-migration-plan.md), [docs/02-aport-research.md](02-aport-research.md), [docs/03-programmer-architecture.md](03-programmer-architecture.md), [docs/05-understanding.md](05-understanding.md), [docs/06-infra-notes.md](06-infra-notes.md), [research/01-analogs.md](../research/01-analogs.md), [research/02-hermes-out-of-box.md](../research/02-hermes-out-of-box.md), [research/03-gaps.md](../research/03-gaps.md).
+- Репозиторий `GeniusBotsLab/nmagent`, ветка `plan/initial`: [docs/01-migration-plan.md](01-migration-plan.md), [docs/02-aport-research.md](02-aport-research.md), [docs/03-programmer-architecture.md](03-programmer-architecture.md), [docs/05-understanding.md](05-understanding.md), [docs/06-infra-notes.md](06-infra-notes.md), [research/01-analogs.md](../research/01-analogs.md), [research/02-hermes-out-of-box.md](../research/02-hermes-out-of-box.md), [research/03-gaps.md](../research/03-gaps.md).
 - Ветка `research`: `research/external-models.md`.
 - Полный план Программиста: [docs/04b-programmer-frankenstein.md](04b-programmer-frankenstein.md).
 - Справка `hermes cron --help` / `hermes cron create --help` и живой конфиг на ВМ — только чтение, 7 декабря 2026. Версия: Hermes Agent v0.23.6 (2026.9.24), тег/коммит агента `a6d60eda2aa6`. Заданий cron сейчас **нет**. Планировщик крутится внутри работающего шлюза.
@@ -489,7 +491,7 @@ hermes -p allin cron create "*/10 * * * *" \
 4. Память: `hermes memory off`.
 5. Профили: park / stop адаптеров, не сносить каталоги без «да».
 6. Swap/размер ВМ: отдельно, силами хостера.
-7. Grok-копии остаются живыми до отдельного «да» на выключение. Франкенштейн до закрытия этапа 8 — параллельный контур, не замена.
+7. Grok-копии остаются живыми до отдельного «да» на выключение. nmagent v1 Frankenstein до закрытия этапа 8 — параллельный контур, не замена.
 
 ---
 
@@ -530,7 +532,7 @@ hermes -p allin cron create "*/10 * * * *" \
 
 ### Апорт — ожидается
 
-Отдельного отзыва Апорта именно на план «Франкенштейн» ещё нет. Когда придёт — вписать сюда.
+Отдельного отзыва Апорта именно на план nmagent v1 Frankenstein ещё нет. Когда придёт — вписать сюда.
 
 Уже использовано как исследование (не замена отзыва): [docs/02-aport-research.md](02-aport-research.md) — hosted rooms не сертифицированы для живой multi-profile установки; на 1 CPU / 2 ГБ начинать с одного субагента глубины 1; cron на малой ВМ — script-only; провайдер памяти держать вне этой ВМ; сжатие 50% и гигиена сессий 85%; разрывы: watchdog, наблюдаемость, лимиты циклов не подтверждены как готовый контур.
 
