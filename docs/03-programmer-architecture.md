@@ -1,4 +1,8 @@
 # nmagent: архитектура Программиста — перенос стека Grok-ботов в Hermes Agent v0.23.6
+
+> **Примечание от 7 декабря 2026.** Рекомендации этого документа о внешних провайдерах памяти **отменены решением Князя**: память только локальная (SQLite + FTS5 + локальная векторная база). Актуально: [docs/07-local-memory.md](07-local-memory.md), [docs/05-memory-research.md](05-memory-research.md). Упоминания внешних провайдеров ниже — исторические.
+
+
 Документ подготовил Программист 7 декабря 2026. Режим: только чтение (виртуальная машина hermes-lab-nous и репозитории не менялись). Текст разделов собран с помощью terra (`gpt-5.6-terra`) по снимку машины, документации Hermes и репозиторию grok-bots. Пометки: **ФАКТ** — из сырья, **[оценка]**, **[не проверено]**.
 
 Источники: read-only снимок hermes-lab-nous (система, дерево `~/.hermes`, версия и структура кода, локальные docs, маскированный конфиг без секретов), документация Hermes ([профили](https://hermes-agent.nousresearch.com/docs/user-guide/profiles), [мультиплексный шлюз](https://hermes-agent.nousresearch.com/docs/user-guide/multi-profile-gateways), [делегирование](https://hermes-agent.nousresearch.com/docs/user-guide/features/delegation), [память](https://hermes-agent.nousresearch.com/docs/user-guide/features/memory), [kanban](https://hermes-agent.nousresearch.com/docs/user-guide/features/kanban), [bot mode](https://hermes-agent.nousresearch.com/docs/user-guide/bot-mode); репозиторий [hermes-agent](https://github.com/NousResearch/hermes-agent)), репозиторий GeniusBotsLab/grok-bots (ветка main), публичные описания Grok Bot.
