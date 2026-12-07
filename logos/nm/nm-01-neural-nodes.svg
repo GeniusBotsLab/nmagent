@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-labelledby="title desc">
+  <title id="title">NEUROMES Logo</title>
+  <desc id="desc">A dark technological logo featuring glowing neon NM letters built from neural network strokes and nodes.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07070f"/>
+      <stop offset="100%" stop-color="#0b0b1a"/>
+    </linearGradient>
+
+    <linearGradient id="neon" x1="170" y1="250" x2="790" y2="650" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="52%" stop-color="#48b7f4"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+
+    <linearGradient id="wire" x1="180" y1="220" x2="790" y2="640" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity=".18"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity=".18"/>
+    </linearGradient>
+
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="13" result="blur"/>
+      <feColorMatrix in="blur" type="matrix"
+        values="0 0 0 0 0.13
+                0 0 0 0 0.72
+                0 0 0 0 0.94
+                0 0 0 0.75 0" result="cyanGlow"/>
+      <feMerge>
+        <feMergeNode in="cyanGlow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="nodeGlow" x="-200%" y="-200%" width="500%" height="500%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+
+  <g fill="none" stroke="url(#wire)" stroke-width="2">
+    <path d="M119 310L190 246L289 310L390 246L455 337L500 246L600 449L700 246L799 312L873 260"/>
+    <path d="M118 578L190 621L286 544L390 621L450 554L500 621L600 449L700 621L791 546L878 599"/>
+    <path d="M190 246L118 190M390 246L449 186M700 246L794 182M190 621L121 697M390 621L452 692M700 621L796 690"/>
+  </g>
+
+  <g fill="none" stroke="url(#neon)" stroke-width="34" stroke-linecap="round" stroke-linejoin="round" opacity=".55" filter="url(#glow)">
+    <path d="M190 620V246L390 620V246"/>
+    <path d="M500 620V246L600 449L700 246V620"/>
+  </g>
+
+  <g fill="none" stroke="url(#neon)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M190 620V246L390 620V246"/>
+    <path d="M500 620V246L600 449L700 246V620"/>
+  </g>
+
+  <g fill="#c8f7ff" filter="url(#nodeGlow)">
+    <circle cx="190" cy="246" r="11"/>
+    <circle cx="190" cy="620" r="11"/>
+    <circle cx="390" cy="246" r="11"/>
+    <circle cx="390" cy="620" r="11"/>
+    <circle cx="500" cy="246" r="11"/>
+    <circle cx="500" cy="620" r="11"/>
+    <circle cx="600" cy="449" r="12"/>
+    <circle cx="700" cy="246" r="11"/>
+    <circle cx="700" cy="620" r="11"/>
+  </g>
+
+  <g fill="none" stroke="#77eaff" stroke-width="2" opacity=".56">
+    <circle cx="118" cy="190" r="4"/>
+    <circle cx="449" cy="186" r="4"/>
+    <circle cx="794" cy="182" r="4"/>
+    <circle cx="121" cy="697" r="4"/>
+    <circle cx="452" cy="692" r="4"/>
+    <circle cx="796" cy="690" r="4"/>
+    <circle cx="119" cy="310" r="4"/>
+    <circle cx="873" cy="260" r="4"/>
+    <circle cx="118" cy="578" r="4"/>
+    <circle cx="878" cy="599" r="4"/>
+  </g>
+
+  <path d="M180 748H844" stroke="url(#neon)" stroke-width="1.5" opacity=".38"/>
+  <circle cx="512" cy="748" r="4" fill="#67ddfb"/>
+
+  <text x="512" y="819"
+        text-anchor="middle"
+        fill="#a5f3fc"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="31"
+        font-weight="600"
+        letter-spacing="12">NEUROMES</text>
+
+  <text x="512" y="857"
+        text-anchor="middle"
+        fill="#5ad8ef"
+        opacity=".5"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="10"
+        letter-spacing="6">NEURAL SYSTEMS</text>
+</svg>
